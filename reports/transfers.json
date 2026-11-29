@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T13:38:45.355968",
+  "updated_at": "2026-11-29T18:37:16.482753",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20025,6 +20025,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-11-29T12:32:43Z|3279|Bommer||5222222.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-11-29T16:14:45Z",
+      "date": "2026-11-29",
+      "player_id": "2038",
+      "player_name": "Laimer",
+      "buyer": null,
+      "seller": "Thomasson",
+      "price": 26876656.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-11-29T16:14:45Z|2038||Thomasson|26876656.00"
+    },
+    {
+      "transfer_id": "43",
+      "timestamp": "2026-11-29T16:50:11Z",
+      "date": "2026-11-29",
+      "player_id": "2897",
+      "player_name": "Reitz",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 8888888.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-11-29T16:50:11Z|2897|Bommer||8888888.00"
     }
   ]
 }
