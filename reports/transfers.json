@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:50:42.578991",
+  "updated_at": "2026-11-29T12:37:27.591317",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20010,6 +20010,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-11-29T09:39:06Z|7242|Fabian||3788888.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-11-29T12:32:43Z",
+      "date": "2026-11-29",
+      "player_id": "3279",
+      "player_name": "Vušković",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 5222222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-11-29T12:32:43Z|3279|Bommer||5222222.00"
     }
   ]
 }
