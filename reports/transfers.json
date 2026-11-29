@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T22:39:12.741114",
+  "updated_at": "2026-11-29T10:50:42.578991",
   "transfers": [
     {
       "transfer_id": "13",
@@ -19950,6 +19950,66 @@
       "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-11-28T21:59:38Z|3471||Fabian|8406803.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-11-29T07:32:55Z",
+      "date": "2026-11-29",
+      "player_id": "2201",
+      "player_name": "Maina",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 8008888.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-11-29T07:32:55Z|2201|Flo24||8008888.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-11-29T08:07:57Z",
+      "date": "2026-11-29",
+      "player_id": "4296",
+      "player_name": "Pejčinović",
+      "buyer": null,
+      "seller": "Bommer",
+      "price": 5262328.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-11-29T08:07:57Z|4296||Bommer|5262328.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-11-29T08:08:07Z",
+      "date": "2026-11-29",
+      "player_id": "4563",
+      "player_name": "Badé",
+      "buyer": null,
+      "seller": "Bommer",
+      "price": 4972584.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-11-29T08:08:07Z|4563||Bommer|4972584.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-11-29T09:39:06Z",
+      "date": "2026-11-29",
+      "player_id": "7242",
+      "player_name": "Gosens",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 3788888.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-11-29T09:39:06Z|7242|Fabian||3788888.00"
     }
   ]
 }
