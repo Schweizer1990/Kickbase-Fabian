@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T15:53:01.793146",
+  "updated_at": "2026-11-30T22:39:50.710617",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20110,9 +20110,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 4946215.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 5152619.0,
+      "overpay": -206404.0,
+      "overpay_pct": -4.01,
       "type": "kickbase_purchase",
       "event_key": "2026-11-30T01:16:03Z|2764|Fabian||4946215.00"
     },
@@ -20125,11 +20125,26 @@
       "buyer": "Bommer",
       "seller": null,
       "price": 6666669.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 5669520.0,
+      "overpay": 997149.0,
+      "overpay_pct": 17.59,
       "type": "kickbase_purchase",
       "event_key": "2026-11-30T11:09:05Z|2863|Bommer||6666669.00"
+    },
+    {
+      "transfer_id": "18",
+      "timestamp": "2026-11-30T19:07:37Z",
+      "date": "2026-11-30",
+      "player_id": "10122",
+      "player_name": "Gruber",
+      "buyer": "Thomasson",
+      "seller": null,
+      "price": 7786022.0,
+      "market_value_at_transfer": 7892180.0,
+      "overpay": -106158.0,
+      "overpay_pct": -1.35,
+      "type": "kickbase_purchase",
+      "event_key": "2026-11-30T19:07:37Z|10122|Thomasson||7786022.00"
     }
   ]
 }
