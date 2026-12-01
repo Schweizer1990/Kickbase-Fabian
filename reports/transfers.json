@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T12:07:48.434669",
+  "updated_at": "2026-12-01T22:55:51.186336",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20170,9 +20170,9 @@
       "buyer": "Simon Koller",
       "seller": null,
       "price": 950008.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 798980.0,
+      "overpay": 151028.0,
+      "overpay_pct": 18.9,
       "type": "kickbase_purchase",
       "event_key": "2026-12-01T02:53:57Z|13433|Simon Koller||950008.00"
     },
@@ -20185,9 +20185,9 @@
       "buyer": null,
       "seller": "KönigMario",
       "price": 7127934.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 6848742.0,
+      "overpay": 279192.0,
+      "overpay_pct": 4.08,
       "type": "kickbase_sale",
       "event_key": "2026-12-01T06:23:39Z|2967||KönigMario|7127934.00"
     },
@@ -20200,9 +20200,9 @@
       "buyer": null,
       "seller": "KönigMario",
       "price": 10407270.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 9882220.0,
+      "overpay": 525050.0,
+      "overpay_pct": 5.31,
       "type": "kickbase_sale",
       "event_key": "2026-12-01T06:24:27Z|11665||KönigMario|10407270.00"
     },
@@ -20215,11 +20215,41 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 8632454.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 8578445.0,
+      "overpay": 54009.0,
+      "overpay_pct": 0.63,
       "type": "kickbase_purchase",
       "event_key": "2026-12-01T07:35:09Z|2261|Fabian||8632454.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-01T15:21:23Z",
+      "date": "2026-12-01",
+      "player_id": "12321",
+      "player_name": "Simpson-Pusey",
+      "buyer": "Simon Koller",
+      "seller": null,
+      "price": 15555578.0,
+      "market_value_at_transfer": 11456079.0,
+      "overpay": 4099499.0,
+      "overpay_pct": 35.78,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-01T15:21:23Z|12321|Simon Koller||15555578.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-01T20:30:39Z",
+      "date": "2026-12-01",
+      "player_id": "12314",
+      "player_name": "Ndiaye",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 2053385.0,
+      "market_value_at_transfer": 2378412.0,
+      "overpay": -325027.0,
+      "overpay_pct": -13.67,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-01T20:30:39Z|12314|Marc Frischiniemi||2053385.00"
     }
   ]
 }
