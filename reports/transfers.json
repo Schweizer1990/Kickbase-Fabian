@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:42:38.783569",
+  "updated_at": "2026-12-02T14:14:28.005305",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20250,6 +20250,66 @@
       "overpay_pct": -13.67,
       "type": "kickbase_purchase",
       "event_key": "2026-12-01T20:30:39Z|12314|Marc Frischiniemi||2053385.00"
+    },
+    {
+      "transfer_id": "29",
+      "timestamp": "2026-12-02T10:01:18Z",
+      "date": "2026-12-02",
+      "player_id": "7320",
+      "player_name": "Scheller",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 11360000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-02T10:01:18Z|7320|Marc Frischiniemi||11360000.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-02T10:17:19Z",
+      "date": "2026-12-02",
+      "player_id": "670",
+      "player_name": "Karaman",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 7126245.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-02T10:17:19Z|670||Marc Frischiniemi|7126245.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-02T12:20:52Z",
+      "date": "2026-12-02",
+      "player_id": "13433",
+      "player_name": "Lemke",
+      "buyer": null,
+      "seller": "Simon Koller",
+      "price": 798980.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-02T12:20:52Z|13433||Simon Koller|798980.00"
+    },
+    {
+      "transfer_id": "15",
+      "timestamp": "2026-12-02T12:22:04Z",
+      "date": "2026-12-02",
+      "player_id": "6199",
+      "player_name": "Machino",
+      "buyer": null,
+      "seller": "Simon Koller",
+      "price": 6060690.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-02T12:22:04Z|6199||Simon Koller|6060690.00"
     }
   ]
 }
