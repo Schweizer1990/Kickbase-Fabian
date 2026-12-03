@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:24:22.103624",
+  "updated_at": "2026-12-03T18:33:37.706112",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20400,6 +20400,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-03T05:48:48Z|1553|Joel||6012455.00"
+    },
+    {
+      "transfer_id": "29",
+      "timestamp": "2026-12-03T12:38:28Z",
+      "date": "2026-12-03",
+      "player_id": "2498",
+      "player_name": "Baack",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 3872221.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-03T12:38:28Z|2498|Fabian||3872221.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-03T18:30:09Z",
+      "date": "2026-12-03",
+      "player_id": "4406",
+      "player_name": "Dina Ebimbe",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 4088832.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-03T18:30:09Z|4406||Marc Frischiniemi|4088832.00"
     }
   ]
 }
