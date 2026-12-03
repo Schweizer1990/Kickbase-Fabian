@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:48:14.048571",
+  "updated_at": "2026-12-03T04:04:13.474014",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20260,9 +20260,9 @@
       "buyer": "Marc Frischiniemi",
       "seller": null,
       "price": 11360000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10544691.0,
+      "overpay": 815309.0,
+      "overpay_pct": 7.73,
       "type": "kickbase_purchase",
       "event_key": "2026-12-02T10:01:18Z|7320|Marc Frischiniemi||11360000.00"
     },
@@ -20275,9 +20275,9 @@
       "buyer": null,
       "seller": "Marc Frischiniemi",
       "price": 7126245.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 6943929.0,
+      "overpay": 182316.0,
+      "overpay_pct": 2.63,
       "type": "kickbase_sale",
       "event_key": "2026-12-02T10:17:19Z|670||Marc Frischiniemi|7126245.00"
     },
@@ -20290,9 +20290,9 @@
       "buyer": null,
       "seller": "Simon Koller",
       "price": 798980.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 975723.0,
+      "overpay": -176743.0,
+      "overpay_pct": -18.11,
       "type": "kickbase_sale",
       "event_key": "2026-12-02T12:20:52Z|13433||Simon Koller|798980.00"
     },
@@ -20305,9 +20305,9 @@
       "buyer": null,
       "seller": "Simon Koller",
       "price": 6060690.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 6174472.0,
+      "overpay": -113782.0,
+      "overpay_pct": -1.84,
       "type": "kickbase_sale",
       "event_key": "2026-12-02T12:22:04Z|6199||Simon Koller|6060690.00"
     },
@@ -20320,9 +20320,9 @@
       "buyer": "Mario",
       "seller": null,
       "price": 4650000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 4692021.0,
+      "overpay": -42021.0,
+      "overpay_pct": -0.9,
       "type": "kickbase_purchase",
       "event_key": "2026-12-02T15:40:27Z|3318|Mario||4650000.00"
     },
@@ -20335,9 +20335,9 @@
       "buyer": null,
       "seller": "Joel",
       "price": 24783778.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 24435940.0,
+      "overpay": 347838.0,
+      "overpay_pct": 1.42,
       "type": "kickbase_sale",
       "event_key": "2026-12-02T15:51:12Z|3190||Joel|24783778.00"
     },
@@ -20350,9 +20350,9 @@
       "buyer": "Simon Koller",
       "seller": null,
       "price": 7111114.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 7078530.0,
+      "overpay": 32584.0,
+      "overpay_pct": 0.46,
       "type": "kickbase_purchase",
       "event_key": "2026-12-02T16:19:21Z|577|Simon Koller||7111114.00"
     },
@@ -20365,11 +20365,26 @@
       "buyer": "Marc Frischiniemi",
       "seller": null,
       "price": 4194358.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 4088832.0,
+      "overpay": 105526.0,
+      "overpay_pct": 2.58,
       "type": "kickbase_purchase",
       "event_key": "2026-12-02T16:44:37Z|4406|Marc Frischiniemi||4194358.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-02T19:12:42Z",
+      "date": "2026-12-02",
+      "player_id": "4606",
+      "player_name": "Kuruçay",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 10599214.0,
+      "market_value_at_transfer": 10617812.0,
+      "overpay": -18598.0,
+      "overpay_pct": -0.18,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-02T19:12:42Z|4606||Fabian|10599214.00"
     }
   ]
 }
