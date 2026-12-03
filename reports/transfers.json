@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:04:13.474014",
+  "updated_at": "2026-12-03T12:24:22.103624",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20385,6 +20385,21 @@
       "overpay_pct": -0.18,
       "type": "kickbase_sale",
       "event_key": "2026-12-02T19:12:42Z|4606||Fabian|10599214.00"
+    },
+    {
+      "transfer_id": "40",
+      "timestamp": "2026-12-03T05:48:48Z",
+      "date": "2026-12-03",
+      "player_id": "1553",
+      "player_name": "Haberer",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 6012455.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-03T05:48:48Z|1553|Joel||6012455.00"
     }
   ]
 }
