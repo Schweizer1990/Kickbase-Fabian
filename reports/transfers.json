@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:33:37.706112",
+  "updated_at": "2026-12-04T05:25:26.196420",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20395,9 +20395,9 @@
       "buyer": "Joel",
       "seller": null,
       "price": 6012455.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 5627057.0,
+      "overpay": 385398.0,
+      "overpay_pct": 6.85,
       "type": "kickbase_purchase",
       "event_key": "2026-12-03T05:48:48Z|1553|Joel||6012455.00"
     },
@@ -20410,9 +20410,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 3872221.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 3875132.0,
+      "overpay": -2911.0,
+      "overpay_pct": -0.08,
       "type": "kickbase_purchase",
       "event_key": "2026-12-03T12:38:28Z|2498|Fabian||3872221.00"
     },
@@ -20425,11 +20425,86 @@
       "buyer": null,
       "seller": "Marc Frischiniemi",
       "price": 4088832.0,
+      "market_value_at_transfer": 3780713.0,
+      "overpay": 308119.0,
+      "overpay_pct": 8.15,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-03T18:30:09Z|4406||Marc Frischiniemi|4088832.00"
+    },
+    {
+      "transfer_id": "18",
+      "timestamp": "2026-12-03T18:38:58Z",
+      "date": "2026-12-03",
+      "player_id": "8307",
+      "player_name": "Sano",
+      "buyer": null,
+      "seller": "Bommer",
+      "price": 19859688.0,
+      "market_value_at_transfer": 19912430.0,
+      "overpay": -52742.0,
+      "overpay_pct": -0.26,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-03T18:38:58Z|8307||Bommer|19859688.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-03T20:02:44Z",
+      "date": "2026-12-03",
+      "player_id": "2358",
+      "player_name": "Krauß",
+      "buyer": null,
+      "seller": "Flo24",
+      "price": 8731458.0,
+      "market_value_at_transfer": 8785574.0,
+      "overpay": -54116.0,
+      "overpay_pct": -0.62,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-03T20:02:44Z|2358||Flo24|8731458.00"
+    },
+    {
+      "transfer_id": "43",
+      "timestamp": "2026-12-03T21:06:02Z",
+      "date": "2026-12-03",
+      "player_id": "8061",
+      "player_name": "Bakayoko",
+      "buyer": null,
+      "seller": "Joel",
+      "price": 2844117.0,
+      "market_value_at_transfer": 2844117.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-03T21:06:02Z|8061||Joel|2844117.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-03T21:12:59Z",
+      "date": "2026-12-03",
+      "player_id": "7349",
+      "player_name": "Jeltsch",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 9605518.0,
+      "market_value_at_transfer": 9605518.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-03T21:12:59Z|7349||Mario|9605518.00"
+    },
+    {
+      "transfer_id": "18",
+      "timestamp": "2026-12-04T00:26:57Z",
+      "date": "2026-12-04",
+      "player_id": "2006",
+      "player_name": "Posch",
+      "buyer": null,
+      "seller": "Flo24",
+      "price": 8494966.0,
       "market_value_at_transfer": null,
       "overpay": null,
       "overpay_pct": null,
       "type": "kickbase_sale",
-      "event_key": "2026-12-03T18:30:09Z|4406||Marc Frischiniemi|4088832.00"
+      "event_key": "2026-12-04T00:26:57Z|2006||Flo24|8494966.00"
     }
   ]
 }
