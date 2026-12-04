@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:25:26.196420",
+  "updated_at": "2026-12-04T18:08:47.347317",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20505,6 +20505,51 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-04T00:26:57Z|2006||Flo24|8494966.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-04T06:02:19Z",
+      "date": "2026-12-04",
+      "player_id": "12314",
+      "player_name": "Ndiaye",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 2916671.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-04T06:02:19Z|12314||Marc Frischiniemi|2916671.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-04T07:56:25Z",
+      "date": "2026-12-04",
+      "player_id": "1961",
+      "player_name": "Gnabry",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 11511155.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-04T07:56:25Z|1961|Mario||11511155.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-04T16:51:19Z",
+      "date": "2026-12-04",
+      "player_id": "14241",
+      "player_name": "Medina",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 16009663.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-04T16:51:19Z|14241||Mario|16009663.00"
     }
   ]
 }
