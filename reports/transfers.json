@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:44:11.653314",
+  "updated_at": "2026-12-05T13:33:26.817556",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20580,6 +20580,51 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-05T08:04:21Z|14908|Mario||757126.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-05T12:44:21Z",
+      "date": "2026-12-05",
+      "player_id": "7463",
+      "player_name": "Onyeka",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 7606379.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-05T12:44:21Z|7463||Fabian|7606379.00"
+    },
+    {
+      "transfer_id": "40",
+      "timestamp": "2026-12-05T12:44:29Z",
+      "date": "2026-12-05",
+      "player_id": "9683",
+      "player_name": "Ilic",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 5710890.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-05T12:44:29Z|9683||Fabian|5710890.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-05T12:47:52Z",
+      "date": "2026-12-05",
+      "player_id": "7242",
+      "player_name": "Gosens",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 4623493.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-05T12:47:52Z|7242||Fabian|4623493.00"
     }
   ]
 }
