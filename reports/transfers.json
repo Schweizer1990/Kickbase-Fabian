@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:33:26.817556",
+  "updated_at": "2026-12-05T18:42:54.436120",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20625,6 +20625,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-05T12:47:52Z|7242||Fabian|4623493.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-05T13:37:53Z",
+      "date": "2026-12-05",
+      "player_id": "13888",
+      "player_name": "Doué",
+      "buyer": null,
+      "seller": "AndiiRutz_1",
+      "price": 4772475.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-05T13:37:53Z|13888||AndiiRutz_1|4772475.00"
     }
   ]
 }
