@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:42:54.436120",
+  "updated_at": "2026-12-05T19:24:40.485627",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20640,6 +20640,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-05T13:37:53Z|13888||AndiiRutz_1|4772475.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-05T19:09:21Z",
+      "date": "2026-12-05",
+      "player_id": "2725",
+      "player_name": "Bornauw",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 9863854.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-05T19:09:21Z|2725|Fabian||9863854.00"
     }
   ]
 }
