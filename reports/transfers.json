@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:01:47.104722",
+  "updated_at": "2026-12-06T13:46:52.714479",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20700,6 +20700,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-06T08:39:45Z|9776|Joel||3012236.00"
+    },
+    {
+      "transfer_id": "15",
+      "timestamp": "2026-12-06T10:15:07Z",
+      "date": "2026-12-06",
+      "player_id": "2261",
+      "player_name": "Neuhaus",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 8898308.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-06T10:15:07Z|2261||Fabian|8898308.00"
     }
   ]
 }
