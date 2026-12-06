@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:46:52.714479",
+  "updated_at": "2026-12-06T18:37:58.810349",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20715,6 +20715,51 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-06T10:15:07Z|2261||Fabian|8898308.00"
+    },
+    {
+      "transfer_id": "4",
+      "timestamp": "2026-12-06T13:58:01Z",
+      "date": "2026-12-06",
+      "player_id": "2144",
+      "player_name": "Koch",
+      "buyer": null,
+      "seller": "Flo24",
+      "price": 25035157.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-06T13:58:01Z|2144||Flo24|25035157.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-06T15:55:07Z",
+      "date": "2026-12-06",
+      "player_id": "7283",
+      "player_name": "Brackelmann",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 9303027.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-06T15:55:07Z|7283||Marc Frischiniemi|9303027.00"
+    },
+    {
+      "transfer_id": "3",
+      "timestamp": "2026-12-06T17:18:06Z",
+      "date": "2026-12-06",
+      "player_id": "9698",
+      "player_name": "Fábio Silva",
+      "buyer": null,
+      "seller": "AndiiRutz_1",
+      "price": 13291604.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-06T17:18:06Z|9698||AndiiRutz_1|13291604.00"
     }
   ]
 }
