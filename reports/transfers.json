@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:14:53.893027",
+  "updated_at": "2026-12-07T23:42:12.077093",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20875,9 +20875,9 @@
       "buyer": "Joel",
       "seller": null,
       "price": 15567533.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 13956331.0,
+      "overpay": 1611202.0,
+      "overpay_pct": 11.54,
       "type": "kickbase_purchase",
       "event_key": "2026-12-07T02:23:28Z|2247|Joel||15567533.00"
     },
@@ -20890,11 +20890,41 @@
       "buyer": "AndiiRutz_1",
       "seller": null,
       "price": 42000005.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 34972476.0,
+      "overpay": 7027529.0,
+      "overpay_pct": 20.09,
       "type": "kickbase_purchase",
       "event_key": "2026-12-07T05:33:17Z|2746|AndiiRutz_1||42000005.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-07T21:12:24Z",
+      "date": "2026-12-07",
+      "player_id": "1809",
+      "player_name": "Wolf",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 9500000.0,
+      "market_value_at_transfer": 9291602.0,
+      "overpay": 208398.0,
+      "overpay_pct": 2.24,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-07T21:12:24Z|1809|Fabian||9500000.00"
+    },
+    {
+      "transfer_id": "5",
+      "timestamp": "2026-12-07T22:46:44Z",
+      "date": "2026-12-07",
+      "player_id": "11007",
+      "player_name": "Irié",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 1532842.0,
+      "market_value_at_transfer": 1532842.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-07T22:46:44Z|11007|Mario||1532842.00"
     }
   ]
 }
