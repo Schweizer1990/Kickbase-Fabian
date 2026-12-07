@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:01:05.158208",
+  "updated_at": "2026-12-07T08:20:46.248884",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20850,6 +20850,51 @@
       "overpay_pct": 18.08,
       "type": "kickbase_purchase",
       "event_key": "2026-12-06T22:46:58Z|7277|Flo24||18222222.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-06T23:53:11Z",
+      "date": "2026-12-06",
+      "player_id": "6080",
+      "player_name": "Pavlović",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 50123456.0,
+      "market_value_at_transfer": 39548088.0,
+      "overpay": 10575368.0,
+      "overpay_pct": 26.74,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-06T23:53:11Z|6080|Joel||50123456.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-07T02:23:28Z",
+      "date": "2026-12-07",
+      "player_id": "2247",
+      "player_name": "Sosa",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 15567533.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-07T02:23:28Z|2247|Joel||15567533.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-07T05:33:17Z",
+      "date": "2026-12-07",
+      "player_id": "2746",
+      "player_name": "Schick",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 42000005.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-07T05:33:17Z|2746|AndiiRutz_1||42000005.00"
     }
   ]
 }
