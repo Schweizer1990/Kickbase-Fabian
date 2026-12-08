@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:42:12.077093",
+  "updated_at": "2026-12-08T05:30:09.147408",
   "transfers": [
     {
       "transfer_id": "13",
@@ -20925,6 +20925,36 @@
       "overpay_pct": 0.0,
       "type": "kickbase_purchase",
       "event_key": "2026-12-07T22:46:44Z|11007|Mario||1532842.00"
+    },
+    {
+      "transfer_id": "40",
+      "timestamp": "2026-12-08T02:56:38Z",
+      "date": "2026-12-08",
+      "player_id": "3102",
+      "player_name": "Rothe",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 3296438.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-08T02:56:38Z|3102|Mario||3296438.00"
+    },
+    {
+      "transfer_id": "43",
+      "timestamp": "2026-12-08T04:18:56Z",
+      "date": "2026-12-08",
+      "player_id": "1689",
+      "player_name": "Henrichs",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 7590000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-08T04:18:56Z|1689|Fabian||7590000.00"
     }
   ]
 }
