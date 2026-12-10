@@ -7,7 +7,7 @@
     "compared_player_count": 474,
     "required_player_count": 237,
     "same_date_revision_count": 0,
-    "observed_at": "2026-12-10T07:31:11.630974+01:00",
+    "observed_at": "2026-12-10T16:18:24.114041+01:00",
     "last_confirmed_at": "2026-12-09T22:12:08.910173+01:00",
     "latest_mv_date": "2026-12-09",
     "evidence": "dated_market_value_history; at least half of comparable players advance"
@@ -1377,6 +1377,10 @@
       "date": "2026-12-09",
       "mv": 25847452.0
     },
+    "15391": {
+      "date": "2026-12-09",
+      "mv": 500000.0
+    },
     "16378": {
       "date": "2026-12-09",
       "mv": 16041266.0
@@ -1938,7 +1942,7 @@
         "rmse": 107257.13
       }
     },
-    "pending_count": 475,
+    "pending_count": 476,
     "invalid_count": 0
   },
   "forecasts": [
@@ -478541,6 +478545,19 @@
       ],
       "previous_daily_change": 0.0,
       "created_at": "2026-12-10T01:44:43.502678+01:00",
+      "status": "pending"
+    },
+    {
+      "player_id": "15391",
+      "base_date": "2026-12-09",
+      "target_date": "2026-12-10",
+      "base_mv": 500000.0,
+      "predicted_change": 646.74,
+      "cohorts": [
+        "traders"
+      ],
+      "previous_daily_change": 0.0,
+      "created_at": "2026-12-10T16:18:24.114041+01:00",
       "status": "pending"
     }
   ]
