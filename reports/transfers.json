@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T08:17:19.557616",
+  "updated_at": "2026-12-11T18:26:40.565761",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21075,6 +21075,81 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-11T02:30:49Z|2850|Fabian||501111.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-11T10:08:31Z",
+      "date": "2026-12-11",
+      "player_id": "18550",
+      "player_name": "Codjo-Evora",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 8888888.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-11T10:08:31Z|18550|Flo24||8888888.00"
+    },
+    {
+      "transfer_id": "10",
+      "timestamp": "2026-12-11T10:39:18Z",
+      "date": "2026-12-11",
+      "player_id": "2939",
+      "player_name": "Dinkçi",
+      "buyer": "Thomasson",
+      "seller": null,
+      "price": 12112808.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-11T10:39:18Z|2939|Thomasson||12112808.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-11T11:36:06Z",
+      "date": "2026-12-11",
+      "player_id": "13448",
+      "player_name": "Aouchiche",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 11582336.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-11T11:36:06Z|13448||Mario|11582336.00"
+    },
+    {
+      "transfer_id": "4",
+      "timestamp": "2026-12-11T11:46:55Z",
+      "date": "2026-12-11",
+      "player_id": "6081",
+      "player_name": "Uzun",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 26750505.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-11T11:46:55Z|6081|AndiiRutz_1||26750505.00"
+    },
+    {
+      "transfer_id": "15",
+      "timestamp": "2026-12-11T15:03:00Z",
+      "date": "2026-12-11",
+      "player_id": "6319",
+      "player_name": "Honorat",
+      "buyer": null,
+      "seller": "Bommer",
+      "price": 8287442.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-11T15:03:00Z|6319||Bommer|8287442.00"
     }
   ]
 }
