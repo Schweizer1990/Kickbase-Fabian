@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:42:01.652984",
+  "updated_at": "2026-12-12T17:40:02.972950",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21195,6 +21195,51 @@
       "overpay_pct": 2.67,
       "type": "kickbase_sale",
       "event_key": "2026-12-11T19:18:12Z|1873||Fabian|20912366.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-12T12:48:23Z",
+      "date": "2026-12-12",
+      "player_id": "2764",
+      "player_name": "Keitel",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 7382326.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-12T12:48:23Z|2764||Fabian|7382326.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-12T15:03:21Z",
+      "date": "2026-12-12",
+      "player_id": "2199",
+      "player_name": "Vagnoman",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 9999999.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-12T15:03:21Z|2199|Bommer||9999999.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-12T16:32:55Z",
+      "date": "2026-12-12",
+      "player_id": "2854",
+      "player_name": "Demirović",
+      "buyer": null,
+      "seller": "AndiiRutz_1",
+      "price": 18470573.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-12T16:32:55Z|2854||AndiiRutz_1|18470573.00"
     }
   ]
 }
