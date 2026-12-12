@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:40:02.972950",
+  "updated_at": "2026-12-12T19:55:15.674415",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21240,6 +21240,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-12T16:32:55Z|2854||AndiiRutz_1|18470573.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-12T18:03:23Z",
+      "date": "2026-12-12",
+      "player_id": "1580",
+      "player_name": "Schwäbe",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 10081711.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-12T18:03:23Z|1580|Mario||10081711.00"
     }
   ]
 }
