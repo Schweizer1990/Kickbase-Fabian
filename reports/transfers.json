@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:55:15.674415",
+  "updated_at": "2026-12-12T21:28:25.141504",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21205,9 +21205,9 @@
       "buyer": null,
       "seller": "Fabian",
       "price": 7382326.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 6909442.0,
+      "overpay": 472884.0,
+      "overpay_pct": 6.84,
       "type": "kickbase_sale",
       "event_key": "2026-12-12T12:48:23Z|2764||Fabian|7382326.00"
     },
@@ -21220,9 +21220,9 @@
       "buyer": "Bommer",
       "seller": null,
       "price": 9999999.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 9825700.0,
+      "overpay": 174299.0,
+      "overpay_pct": 1.77,
       "type": "kickbase_purchase",
       "event_key": "2026-12-12T15:03:21Z|2199|Bommer||9999999.00"
     },
@@ -21235,9 +21235,9 @@
       "buyer": null,
       "seller": "AndiiRutz_1",
       "price": 18470573.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 18478001.0,
+      "overpay": -7428.0,
+      "overpay_pct": -0.04,
       "type": "kickbase_sale",
       "event_key": "2026-12-12T16:32:55Z|2854||AndiiRutz_1|18470573.00"
     },
@@ -21250,9 +21250,9 @@
       "buyer": "Mario",
       "seller": null,
       "price": 10081711.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10097870.0,
+      "overpay": -16159.0,
+      "overpay_pct": -0.16,
       "type": "kickbase_purchase",
       "event_key": "2026-12-12T18:03:23Z|1580|Mario||10081711.00"
     }
