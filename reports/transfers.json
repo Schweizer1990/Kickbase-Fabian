@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T21:09:10.390644",
+  "updated_at": "2026-12-12T03:07:23.664992",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21070,9 +21070,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 501111.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 1111.0,
+      "overpay_pct": 0.22,
       "type": "kickbase_purchase",
       "event_key": "2026-12-11T02:30:49Z|2850|Fabian||501111.00"
     },
