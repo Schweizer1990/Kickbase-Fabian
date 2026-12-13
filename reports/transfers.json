@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:41:38.320708",
+  "updated_at": "2026-12-13T10:03:27.481034",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21300,6 +21300,51 @@
       "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-12T22:13:08Z|14908||Mario|1758751.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-13T07:42:04Z",
+      "date": "2026-12-13",
+      "player_id": "10112",
+      "player_name": "Jaquez",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 9000111.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-13T07:42:04Z|10112|Mario||9000111.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-13T09:29:00Z",
+      "date": "2026-12-13",
+      "player_id": "6168",
+      "player_name": "Fellhauer",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 11280000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-13T09:29:00Z|6168|Marc Frischiniemi||11280000.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-13T09:50:32Z",
+      "date": "2026-12-13",
+      "player_id": "1580",
+      "player_name": "Schwäbe",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 10097870.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-13T09:50:32Z|1580||Mario|10097870.00"
     }
   ]
 }
