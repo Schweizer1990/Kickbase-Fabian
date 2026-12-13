@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T10:03:27.481034",
+  "updated_at": "2026-12-13T19:20:09.483087",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21345,6 +21345,36 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-13T09:50:32Z|1580||Mario|10097870.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-13T13:21:03Z",
+      "date": "2026-12-13",
+      "player_id": "72",
+      "player_name": "Flekken",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 11000058.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-13T13:21:03Z|72|Bommer||11000058.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-13T15:04:47Z",
+      "date": "2026-12-13",
+      "player_id": "6183",
+      "player_name": "Futkeu",
+      "buyer": "KönigMario",
+      "seller": null,
+      "price": 8067269.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-13T15:04:47Z|6183|KönigMario||8067269.00"
     }
   ]
 }
