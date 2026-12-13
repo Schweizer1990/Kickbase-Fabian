@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T19:20:09.483087",
+  "updated_at": "2026-12-13T21:29:51.250678",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21310,9 +21310,9 @@
       "buyer": "Mario",
       "seller": null,
       "price": 9000111.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 7731737.0,
+      "overpay": 1268374.0,
+      "overpay_pct": 16.4,
       "type": "kickbase_purchase",
       "event_key": "2026-12-13T07:42:04Z|10112|Mario||9000111.00"
     },
@@ -21325,9 +21325,9 @@
       "buyer": "Marc Frischiniemi",
       "seller": null,
       "price": 11280000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10653185.0,
+      "overpay": 626815.0,
+      "overpay_pct": 5.88,
       "type": "kickbase_purchase",
       "event_key": "2026-12-13T09:29:00Z|6168|Marc Frischiniemi||11280000.00"
     },
@@ -21340,9 +21340,9 @@
       "buyer": null,
       "seller": "Mario",
       "price": 10097870.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10114762.0,
+      "overpay": -16892.0,
+      "overpay_pct": -0.17,
       "type": "kickbase_sale",
       "event_key": "2026-12-13T09:50:32Z|1580||Mario|10097870.00"
     },
@@ -21355,9 +21355,9 @@
       "buyer": "Bommer",
       "seller": null,
       "price": 11000058.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10396978.0,
+      "overpay": 603080.0,
+      "overpay_pct": 5.8,
       "type": "kickbase_purchase",
       "event_key": "2026-12-13T13:21:03Z|72|Bommer||11000058.00"
     },
@@ -21370,9 +21370,9 @@
       "buyer": "KönigMario",
       "seller": null,
       "price": 8067269.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 5394935.0,
+      "overpay": 2672334.0,
+      "overpay_pct": 49.53,
       "type": "kickbase_purchase",
       "event_key": "2026-12-13T15:04:47Z|6183|KönigMario||8067269.00"
     }
