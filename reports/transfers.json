@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:19:24.131963",
+  "updated_at": "2026-12-14T22:01:16.000792",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21540,6 +21540,21 @@
       "overpay_pct": 3.68,
       "type": "kickbase_sale",
       "event_key": "2026-12-14T20:27:47Z|2887||Flo24|8782128.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-14T21:18:55Z",
+      "date": "2026-12-14",
+      "player_id": "2803",
+      "player_name": "Lemperle",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 6934838.0,
+      "market_value_at_transfer": 6934838.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-14T21:18:55Z|2803||Mario|6934838.00"
     }
   ]
 }
