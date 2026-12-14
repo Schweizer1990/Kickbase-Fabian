@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:40:45.313680",
+  "updated_at": "2026-12-14T06:51:49.346360",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21405,6 +21405,66 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-14T01:18:33Z|12341|Fabian||1954643.00"
+    },
+    {
+      "transfer_id": "10",
+      "timestamp": "2026-12-14T04:09:00Z",
+      "date": "2026-12-14",
+      "player_id": "1996",
+      "player_name": "Friedl",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 19786127.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-14T04:09:00Z|1996||Marc Frischiniemi|19786127.00"
+    },
+    {
+      "transfer_id": "4",
+      "timestamp": "2026-12-14T04:16:43Z",
+      "date": "2026-12-14",
+      "player_id": "7325",
+      "player_name": "Baum",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 9350000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-14T04:16:43Z|7325|Mario||9350000.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-14T04:58:43Z",
+      "date": "2026-12-14",
+      "player_id": "6085",
+      "player_name": "Seimen",
+      "buyer": null,
+      "seller": "Bommer",
+      "price": 13334826.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-14T04:58:43Z|6085||Bommer|13334826.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-14T05:33:56Z",
+      "date": "2026-12-14",
+      "player_id": "15283",
+      "player_name": "Adeline",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 6851545.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-14T05:33:56Z|15283|Fabian||6851545.00"
     }
   ]
 }
