@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:29:51.250678",
+  "updated_at": "2026-12-14T01:40:45.313680",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21375,6 +21375,36 @@
       "overpay_pct": 49.53,
       "type": "kickbase_purchase",
       "event_key": "2026-12-13T15:04:47Z|6183|KönigMario||8067269.00"
+    },
+    {
+      "transfer_id": "40",
+      "timestamp": "2026-12-13T22:19:33Z",
+      "date": "2026-12-13",
+      "player_id": "7684",
+      "player_name": "Aebischer",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 4230636.0,
+      "market_value_at_transfer": 4111766.0,
+      "overpay": 118870.0,
+      "overpay_pct": 2.89,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-13T22:19:33Z|7684|Marc Frischiniemi||4230636.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-14T01:18:33Z",
+      "date": "2026-12-14",
+      "player_id": "12341",
+      "player_name": "Ribeiro",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 1954643.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-14T01:18:33Z|12341|Fabian||1954643.00"
     }
   ]
 }
