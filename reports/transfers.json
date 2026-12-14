@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T06:51:49.346360",
+  "updated_at": "2026-12-14T11:51:57.638147",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21465,6 +21465,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-14T05:33:56Z|15283|Fabian||6851545.00"
+    },
+    {
+      "transfer_id": "3",
+      "timestamp": "2026-12-14T07:18:50Z",
+      "date": "2026-12-14",
+      "player_id": "2148",
+      "player_name": "Meyer",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 1724545.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-14T07:18:50Z|2148|Fabian||1724545.00"
     }
   ]
 }
