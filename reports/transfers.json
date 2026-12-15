@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T22:01:16.000792",
+  "updated_at": "2026-12-15T07:28:10.444726",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21555,6 +21555,36 @@
       "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-14T21:18:55Z|2803||Mario|6934838.00"
+    },
+    {
+      "transfer_id": "15",
+      "timestamp": "2026-12-14T22:07:56Z",
+      "date": "2026-12-14",
+      "player_id": "2850",
+      "player_name": "Olschowsky",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 500000.0,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-14T22:07:56Z|2850||Fabian|500000.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-15T04:34:29Z",
+      "date": "2026-12-15",
+      "player_id": "9642",
+      "player_name": "Matsima",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 18333333.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-15T04:34:29Z|9642|Flo24||18333333.00"
     }
   ]
 }
