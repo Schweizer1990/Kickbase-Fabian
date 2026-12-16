@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:50:29.285036",
+  "updated_at": "2026-12-16T15:31:35.568711",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21615,6 +21615,36 @@
       "overpay_pct": 3.64,
       "type": "kickbase_sale",
       "event_key": "2026-12-15T12:11:34Z|8166||Flo24|11981640.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-16T09:13:50Z",
+      "date": "2026-12-16",
+      "player_id": "7278",
+      "player_name": "Poreba",
+      "buyer": "Thomasson",
+      "seller": null,
+      "price": 9702207.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-16T09:13:50Z|7278|Thomasson||9702207.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-16T09:26:57Z",
+      "date": "2026-12-16",
+      "player_id": "3471",
+      "player_name": "Hložek",
+      "buyer": "KönigMario",
+      "seller": null,
+      "price": 10000011.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-16T09:26:57Z|3471|KönigMario||10000011.00"
     }
   ]
 }
