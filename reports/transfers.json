@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:55:59.838197",
+  "updated_at": "2026-12-16T23:18:12.082671",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21625,9 +21625,9 @@
       "buyer": "Thomasson",
       "seller": null,
       "price": 9702207.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 9833212.0,
+      "overpay": -131005.0,
+      "overpay_pct": -1.33,
       "type": "kickbase_purchase",
       "event_key": "2026-12-16T09:13:50Z|7278|Thomasson||9702207.00"
     },
@@ -21640,9 +21640,9 @@
       "buyer": "KönigMario",
       "seller": null,
       "price": 10000011.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 7305156.0,
+      "overpay": 2694855.0,
+      "overpay_pct": 36.89,
       "type": "kickbase_purchase",
       "event_key": "2026-12-16T09:26:57Z|3471|KönigMario||10000011.00"
     }
