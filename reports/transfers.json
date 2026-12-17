@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:53:09.556982",
+  "updated_at": "2026-12-17T21:13:17.873395",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21670,9 +21670,9 @@
       "buyer": "Thomasson",
       "seller": null,
       "price": 6317875.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 6347018.0,
+      "overpay": -29143.0,
+      "overpay_pct": -0.46,
       "type": "kickbase_purchase",
       "event_key": "2026-12-17T07:19:18Z|15193|Thomasson||6317875.00"
     },
@@ -21685,9 +21685,9 @@
       "buyer": "Flo24",
       "seller": null,
       "price": 5680000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 3343202.0,
+      "overpay": 2336798.0,
+      "overpay_pct": 69.9,
       "type": "kickbase_purchase",
       "event_key": "2026-12-17T09:30:25Z|2449|Flo24||5680000.00"
     },
@@ -21700,9 +21700,9 @@
       "buyer": null,
       "seller": "Fabian",
       "price": 2204301.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 2204433.0,
+      "overpay": -132.0,
+      "overpay_pct": -0.01,
       "type": "kickbase_sale",
       "event_key": "2026-12-17T10:23:15Z|12341||Fabian|2204301.00"
     },
@@ -21715,9 +21715,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 1100000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 1111186.0,
+      "overpay": -11186.0,
+      "overpay_pct": -1.01,
       "type": "kickbase_purchase",
       "event_key": "2026-12-17T16:38:02Z|15256|Fabian||1100000.00"
     }
