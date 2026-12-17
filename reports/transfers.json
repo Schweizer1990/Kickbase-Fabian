@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:50:00.073456",
+  "updated_at": "2026-12-17T11:08:15.250441",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21690,6 +21690,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-17T09:30:25Z|2449|Flo24||5680000.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-17T10:23:15Z",
+      "date": "2026-12-17",
+      "player_id": "12341",
+      "player_name": "Ribeiro",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 2204301.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-17T10:23:15Z|12341||Fabian|2204301.00"
     }
   ]
 }
