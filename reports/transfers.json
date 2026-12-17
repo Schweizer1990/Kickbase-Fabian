@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:22:42.904046",
+  "updated_at": "2026-12-17T20:53:09.556982",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21705,6 +21705,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-17T10:23:15Z|12341||Fabian|2204301.00"
+    },
+    {
+      "transfer_id": "10",
+      "timestamp": "2026-12-17T16:38:02Z",
+      "date": "2026-12-17",
+      "player_id": "15256",
+      "player_name": "Wójcik",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 1100000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-17T16:38:02Z|15256|Fabian||1100000.00"
     }
   ]
 }
