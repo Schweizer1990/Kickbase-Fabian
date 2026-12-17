@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:18:12.082671",
+  "updated_at": "2026-12-17T09:50:00.073456",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21645,6 +21645,51 @@
       "overpay_pct": 36.89,
       "type": "kickbase_purchase",
       "event_key": "2026-12-16T09:26:57Z|3471|KönigMario||10000011.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-16T23:45:04Z",
+      "date": "2026-12-16",
+      "player_id": "4563",
+      "player_name": "Badé",
+      "buyer": "KönigMario",
+      "seller": null,
+      "price": 9525622.0,
+      "market_value_at_transfer": 7236646.0,
+      "overpay": 2288976.0,
+      "overpay_pct": 31.63,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-16T23:45:04Z|4563|KönigMario||9525622.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-17T07:19:18Z",
+      "date": "2026-12-17",
+      "player_id": "15193",
+      "player_name": "Rots",
+      "buyer": "Thomasson",
+      "seller": null,
+      "price": 6317875.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-17T07:19:18Z|15193|Thomasson||6317875.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-17T09:30:25Z",
+      "date": "2026-12-17",
+      "player_id": "2449",
+      "player_name": "Hwang",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 5680000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-17T09:30:25Z|2449|Flo24||5680000.00"
     }
   ]
 }
