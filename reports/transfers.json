@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:13:17.873395",
+  "updated_at": "2026-12-18T10:42:47.218529",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21720,6 +21720,36 @@
       "overpay_pct": -1.01,
       "type": "kickbase_purchase",
       "event_key": "2026-12-17T16:38:02Z|15256|Fabian||1100000.00"
+    },
+    {
+      "transfer_id": "29",
+      "timestamp": "2026-12-18T05:20:15Z",
+      "date": "2026-12-18",
+      "player_id": "6292",
+      "player_name": "Hansen",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 10273546.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-18T05:20:15Z|6292||Marc Frischiniemi|10273546.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-18T07:14:39Z",
+      "date": "2026-12-18",
+      "player_id": "3284",
+      "player_name": "Rohr",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 17580000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-18T07:14:39Z|3284|Marc Frischiniemi||17580000.00"
     }
   ]
 }
