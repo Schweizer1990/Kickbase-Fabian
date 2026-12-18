@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:08:20.991943",
+  "updated_at": "2026-12-18T20:53:53.837783",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21780,6 +21780,51 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-18T14:00:33Z|11186|Mario||10011111.00"
+    },
+    {
+      "transfer_id": "13",
+      "timestamp": "2026-12-18T16:10:32Z",
+      "date": "2026-12-18",
+      "player_id": "9642",
+      "player_name": "Matsima",
+      "buyer": null,
+      "seller": "Flo24",
+      "price": 10413867.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-18T16:10:32Z|9642||Flo24|10413867.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-18T19:27:58Z",
+      "date": "2026-12-18",
+      "player_id": "2199",
+      "player_name": "Vagnoman",
+      "buyer": null,
+      "seller": "Bommer",
+      "price": 9287885.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-18T19:27:58Z|2199||Bommer|9287885.00"
+    },
+    {
+      "transfer_id": "10",
+      "timestamp": "2026-12-18T19:29:55Z",
+      "date": "2026-12-18",
+      "player_id": "10134",
+      "player_name": "Schmetgens",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 10510000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-18T19:29:55Z|10134|Flo24||10510000.00"
     }
   ]
 }
