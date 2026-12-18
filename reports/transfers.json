@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:42:47.218529",
+  "updated_at": "2026-12-18T12:25:13.030492",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21750,6 +21750,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-18T07:14:39Z|3284|Marc Frischiniemi||17580000.00"
+    },
+    {
+      "transfer_id": "5",
+      "timestamp": "2026-12-18T11:38:56Z",
+      "date": "2026-12-18",
+      "player_id": "11007",
+      "player_name": "Irié",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 3553016.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-18T11:38:56Z|11007||Mario|3553016.00"
     }
   ]
 }
