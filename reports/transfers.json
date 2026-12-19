@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:53:53.837783",
+  "updated_at": "2026-12-19T10:13:50.155505",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21730,9 +21730,9 @@
       "buyer": null,
       "seller": "Marc Frischiniemi",
       "price": 10273546.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 9213321.0,
+      "overpay": 1060225.0,
+      "overpay_pct": 11.51,
       "type": "kickbase_sale",
       "event_key": "2026-12-18T05:20:15Z|6292||Marc Frischiniemi|10273546.00"
     },
@@ -21745,9 +21745,9 @@
       "buyer": "Marc Frischiniemi",
       "seller": null,
       "price": 17580000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 16190916.0,
+      "overpay": 1389084.0,
+      "overpay_pct": 8.58,
       "type": "kickbase_purchase",
       "event_key": "2026-12-18T07:14:39Z|3284|Marc Frischiniemi||17580000.00"
     },
@@ -21760,9 +21760,9 @@
       "buyer": null,
       "seller": "Mario",
       "price": 3553016.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 3544664.0,
+      "overpay": 8352.0,
+      "overpay_pct": 0.24,
       "type": "kickbase_sale",
       "event_key": "2026-12-18T11:38:56Z|11007||Mario|3553016.00"
     },
@@ -21775,9 +21775,9 @@
       "buyer": "Mario",
       "seller": null,
       "price": 10011111.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 8856286.0,
+      "overpay": 1154825.0,
+      "overpay_pct": 13.04,
       "type": "kickbase_purchase",
       "event_key": "2026-12-18T14:00:33Z|11186|Mario||10011111.00"
     },
@@ -21790,9 +21790,9 @@
       "buyer": null,
       "seller": "Flo24",
       "price": 10413867.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10246334.0,
+      "overpay": 167533.0,
+      "overpay_pct": 1.64,
       "type": "kickbase_sale",
       "event_key": "2026-12-18T16:10:32Z|9642||Flo24|10413867.00"
     },
@@ -21805,9 +21805,9 @@
       "buyer": null,
       "seller": "Bommer",
       "price": 9287885.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 9019042.0,
+      "overpay": 268843.0,
+      "overpay_pct": 2.98,
       "type": "kickbase_sale",
       "event_key": "2026-12-18T19:27:58Z|2199||Bommer|9287885.00"
     },
@@ -21820,11 +21820,41 @@
       "buyer": "Flo24",
       "seller": null,
       "price": 10510000.0,
+      "market_value_at_transfer": 4795826.0,
+      "overpay": 5714174.0,
+      "overpay_pct": 119.15,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-18T19:29:55Z|10134|Flo24||10510000.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-18T23:58:05Z",
+      "date": "2026-12-18",
+      "player_id": "15283",
+      "player_name": "Adeline",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 6536850.0,
+      "market_value_at_transfer": 6536850.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-18T23:58:05Z|15283||Fabian|6536850.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-19T09:03:44Z",
+      "date": "2026-12-19",
+      "player_id": "9224",
+      "player_name": "Zimmerschied",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 2888888.0,
       "market_value_at_transfer": null,
       "overpay": null,
       "overpay_pct": null,
       "type": "kickbase_purchase",
-      "event_key": "2026-12-18T19:29:55Z|10134|Flo24||10510000.00"
+      "event_key": "2026-12-19T09:03:44Z|9224|Fabian||2888888.00"
     }
   ]
 }
