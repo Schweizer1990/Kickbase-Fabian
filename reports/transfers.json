@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:26:11.368770",
+  "updated_at": "2026-12-19T20:00:36.741175",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21855,6 +21855,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-19T09:03:44Z|9224|Fabian||2888888.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-19T16:08:56Z",
+      "date": "2026-12-19",
+      "player_id": "11043",
+      "player_name": "Assignon",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 1599999.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-19T16:08:56Z|11043|Fabian||1599999.00"
+    },
+    {
+      "transfer_id": "4",
+      "timestamp": "2026-12-19T16:37:50Z",
+      "date": "2026-12-19",
+      "player_id": "7325",
+      "player_name": "Baum",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 9730358.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-19T16:37:50Z|7325||Mario|9730358.00"
     }
   ]
 }
