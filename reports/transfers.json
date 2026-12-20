@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:00:36.741175",
+  "updated_at": "2026-12-20T10:18:16.578163",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21850,9 +21850,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 2888888.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 3062828.0,
+      "overpay": -173940.0,
+      "overpay_pct": -5.68,
       "type": "kickbase_purchase",
       "event_key": "2026-12-19T09:03:44Z|9224|Fabian||2888888.00"
     },
@@ -21865,9 +21865,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 1599999.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 1710006.0,
+      "overpay": -110007.0,
+      "overpay_pct": -6.43,
       "type": "kickbase_purchase",
       "event_key": "2026-12-19T16:08:56Z|11043|Fabian||1599999.00"
     },
@@ -21880,11 +21880,26 @@
       "buyer": null,
       "seller": "Mario",
       "price": 9730358.0,
+      "market_value_at_transfer": 9693705.0,
+      "overpay": 36653.0,
+      "overpay_pct": 0.38,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-19T16:37:50Z|7325||Mario|9730358.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-20T00:33:55Z",
+      "date": "2026-12-20",
+      "player_id": "11512",
+      "player_name": "Capaldo",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 9300111.0,
       "market_value_at_transfer": null,
       "overpay": null,
       "overpay_pct": null,
-      "type": "kickbase_sale",
-      "event_key": "2026-12-19T16:37:50Z|7325||Mario|9730358.00"
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-20T00:33:55Z|11512|Mario||9300111.00"
     }
   ]
 }
