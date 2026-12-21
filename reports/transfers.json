@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:49:12.688023",
+  "updated_at": "2026-12-21T23:21:00.875769",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21910,9 +21910,9 @@
       "buyer": null,
       "seller": "Mario",
       "price": 10772012.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10124600.0,
+      "overpay": 647412.0,
+      "overpay_pct": 6.39,
       "type": "kickbase_sale",
       "event_key": "2026-12-21T11:52:46Z|11967||Mario|10772012.00"
     }
