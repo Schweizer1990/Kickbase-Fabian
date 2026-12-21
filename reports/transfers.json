@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:22:31.687493",
+  "updated_at": "2026-12-21T12:06:21.656165",
   "transfers": [
     {
       "transfer_id": "13",
@@ -21895,11 +21895,26 @@
       "buyer": "Mario",
       "seller": null,
       "price": 9300111.0,
+      "market_value_at_transfer": 9382695.0,
+      "overpay": -82584.0,
+      "overpay_pct": -0.88,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-20T00:33:55Z|11512|Mario||9300111.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-21T11:52:46Z",
+      "date": "2026-12-21",
+      "player_id": "11967",
+      "player_name": "Vieira",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 10772012.0,
       "market_value_at_transfer": null,
       "overpay": null,
       "overpay_pct": null,
-      "type": "kickbase_purchase",
-      "event_key": "2026-12-20T00:33:55Z|11512|Mario||9300111.00"
+      "type": "kickbase_sale",
+      "event_key": "2026-12-21T11:52:46Z|11967||Mario|10772012.00"
     }
   ]
 }
