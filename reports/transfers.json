@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T16:59:35.939493",
+  "updated_at": "2026-12-22T17:29:19.607530",
   "transfers": [
     {
       "transfer_id": "13",
@@ -22095,6 +22095,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-22T16:41:10Z|1920||Fabian|35846295.00"
+    },
+    {
+      "transfer_id": "15",
+      "timestamp": "2026-12-22T17:20:39Z",
+      "date": "2026-12-22",
+      "player_id": "3516",
+      "player_name": "Leopold",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 500000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-22T17:20:39Z|3516||Mario|500000.00"
     }
   ]
 }
