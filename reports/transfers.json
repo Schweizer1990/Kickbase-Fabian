@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:22:00.002777",
+  "updated_at": "2026-12-23T21:27:30.429565",
   "transfers": [
     {
       "transfer_id": "13",
@@ -22920,6 +22920,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-23T21:12:55Z|2876||Mario|500000.00"
+    },
+    {
+      "transfer_id": "4",
+      "timestamp": "2026-12-23T21:25:10Z",
+      "date": "2026-12-23",
+      "player_id": "14920",
+      "player_name": "Pimpong",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 2001111.0,
+      "market_value_at_transfer": 1203702.0,
+      "overpay": 797409.0,
+      "overpay_pct": 66.25,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-23T21:25:10Z|14920|Mario||2001111.00"
     }
   ]
 }
