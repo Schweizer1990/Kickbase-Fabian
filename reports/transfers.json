@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:07:44.926124",
+  "updated_at": "2026-12-23T20:43:28.805757",
   "transfers": [
     {
       "transfer_id": "13",
@@ -22860,6 +22860,51 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-23T15:57:11Z|11680||Simon Koller|1337877.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-23T18:35:46Z",
+      "date": "2026-12-23",
+      "player_id": "11675",
+      "player_name": "Díaz",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 48564878.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-23T18:35:46Z|11675|Joel||48564878.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-23T19:24:18Z",
+      "date": "2026-12-23",
+      "player_id": "8374",
+      "player_name": "Terrier",
+      "buyer": "Thomasson",
+      "seller": null,
+      "price": 500500.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-23T19:24:18Z|8374|Thomasson||500500.00"
+    },
+    {
+      "transfer_id": "4",
+      "timestamp": "2026-12-23T19:32:24Z",
+      "date": "2026-12-23",
+      "player_id": "2887",
+      "player_name": "Dōan",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 9999999.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-23T19:32:24Z|2887|Flo24||9999999.00"
     }
   ]
 }
