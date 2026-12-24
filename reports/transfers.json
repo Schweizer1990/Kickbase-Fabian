@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T18:44:06.833345",
+  "updated_at": "2026-12-24T21:44:48.305693",
   "transfers": [
     {
       "transfer_id": "13",
@@ -22975,9 +22975,9 @@
       "buyer": "Flo24",
       "seller": null,
       "price": 13222222.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 11666008.0,
+      "overpay": 1556214.0,
+      "overpay_pct": 13.34,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T01:49:06Z|2006|Flo24||13222222.00"
     },
@@ -22990,9 +22990,9 @@
       "buyer": null,
       "seller": "Flo24",
       "price": 8677337.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 8419432.0,
+      "overpay": 257905.0,
+      "overpay_pct": 3.06,
       "type": "kickbase_sale",
       "event_key": "2026-12-24T02:50:31Z|6319||Flo24|8677337.00"
     },
@@ -23005,9 +23005,9 @@
       "buyer": "Flo24",
       "seller": null,
       "price": 11122222.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10690963.0,
+      "overpay": 431259.0,
+      "overpay_pct": 4.03,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T11:24:11Z|7463|Flo24||11122222.00"
     },
@@ -23020,9 +23020,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 12222222.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 11741357.0,
+      "overpay": 480865.0,
+      "overpay_pct": 4.1,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T13:32:34Z|3218|Fabian||12222222.00"
     },
@@ -23035,9 +23035,9 @@
       "buyer": "Simon Koller",
       "seller": null,
       "price": 31888885.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 30782329.0,
+      "overpay": 1106556.0,
+      "overpay_pct": 3.59,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T14:47:53Z|3759|Simon Koller||31888885.00"
     },
@@ -23050,9 +23050,9 @@
       "buyer": "AndiiRutz_1",
       "seller": null,
       "price": 72101010.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 66793623.0,
+      "overpay": 5307387.0,
+      "overpay_pct": 7.95,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T17:36:16Z|8329|AndiiRutz_1||72101010.00"
     },
@@ -23065,9 +23065,9 @@
       "buyer": "Bommer",
       "seller": null,
       "price": 8666666.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 8189533.0,
+      "overpay": 477133.0,
+      "overpay_pct": 5.83,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T17:46:23Z|1540|Bommer||8666666.00"
     },
@@ -23085,6 +23085,36 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-24T17:55:27Z|14899||Mario|500000.00"
+    },
+    {
+      "transfer_id": "3",
+      "timestamp": "2026-12-24T18:46:03Z",
+      "date": "2026-12-24",
+      "player_id": "11099",
+      "player_name": "Bellingham",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 24250000.0,
+      "market_value_at_transfer": 22956343.0,
+      "overpay": 1293657.0,
+      "overpay_pct": 5.64,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T18:46:03Z|11099|Marc Frischiniemi||24250000.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-24T20:59:59Z",
+      "date": "2026-12-24",
+      "player_id": "12367",
+      "player_name": "Spalt",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 681215.0,
+      "market_value_at_transfer": 674073.0,
+      "overpay": 7142.0,
+      "overpay_pct": 1.06,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T20:59:59Z|12367|Fabian||681215.00"
     }
   ]
 }
