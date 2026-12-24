@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:48:12.721945",
+  "updated_at": "2026-12-24T11:44:58.053270",
   "transfers": [
     {
       "transfer_id": "13",
@@ -22995,6 +22995,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2026-12-24T02:50:31Z|6319||Flo24|8677337.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-24T11:24:11Z",
+      "date": "2026-12-24",
+      "player_id": "7463",
+      "player_name": "Onyeka",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 11122222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T11:24:11Z|7463|Flo24||11122222.00"
     }
   ]
 }
