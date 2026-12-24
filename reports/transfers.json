@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:50:12.698445",
+  "updated_at": "2026-12-24T17:08:22.915808",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23010,6 +23010,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T11:24:11Z|7463|Flo24||11122222.00"
+    },
+    {
+      "transfer_id": "5",
+      "timestamp": "2026-12-24T13:32:34Z",
+      "date": "2026-12-24",
+      "player_id": "3218",
+      "player_name": "Backhaus",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 12222222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T13:32:34Z|3218|Fabian||12222222.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-24T14:47:53Z",
+      "date": "2026-12-24",
+      "player_id": "3759",
+      "player_name": "Gutiérrez",
+      "buyer": "Simon Koller",
+      "seller": null,
+      "price": 31888885.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T14:47:53Z|3759|Simon Koller||31888885.00"
     }
   ]
 }
