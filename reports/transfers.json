@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:08:22.915808",
+  "updated_at": "2026-12-24T18:44:06.833345",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23040,6 +23040,51 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T14:47:53Z|3759|Simon Koller||31888885.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-24T17:36:16Z",
+      "date": "2026-12-24",
+      "player_id": "8329",
+      "player_name": "Olise",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 72101010.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T17:36:16Z|8329|AndiiRutz_1||72101010.00"
+    },
+    {
+      "transfer_id": "18",
+      "timestamp": "2026-12-24T17:46:23Z",
+      "date": "2026-12-24",
+      "player_id": "1540",
+      "player_name": "Da Costa",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 8666666.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T17:46:23Z|1540|Bommer||8666666.00"
+    },
+    {
+      "transfer_id": "3",
+      "timestamp": "2026-12-24T17:55:27Z",
+      "date": "2026-12-24",
+      "player_id": "14899",
+      "player_name": "Prates",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 500000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-24T17:55:27Z|14899||Mario|500000.00"
     }
   ]
 }
