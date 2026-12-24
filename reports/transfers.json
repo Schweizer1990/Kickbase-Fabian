@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:43:00.028354",
+  "updated_at": "2026-12-24T07:48:12.721945",
   "transfers": [
     {
       "transfer_id": "13",
@@ -22690,9 +22690,9 @@
       "buyer": null,
       "seller": "KönigMario",
       "price": 500000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-23T02:04:12Z|4352||KönigMario|500000.00"
     },
@@ -22915,9 +22915,9 @@
       "buyer": null,
       "seller": "Mario",
       "price": 500000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-23T21:12:55Z|2876||Mario|500000.00"
     },
@@ -22935,6 +22935,66 @@
       "overpay_pct": 66.25,
       "type": "kickbase_purchase",
       "event_key": "2026-12-23T21:25:10Z|14920|Mario||2001111.00"
+    },
+    {
+      "transfer_id": "18",
+      "timestamp": "2026-12-23T22:09:54Z",
+      "date": "2026-12-23",
+      "player_id": "13438",
+      "player_name": "Ruoppi",
+      "buyer": null,
+      "seller": "AndiiRutz_1",
+      "price": 500000.0,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-23T22:09:54Z|13438||AndiiRutz_1|500000.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-23T22:57:42Z",
+      "date": "2026-12-23",
+      "player_id": "4606",
+      "player_name": "Kuruçay",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 10600011.0,
+      "market_value_at_transfer": 10375367.0,
+      "overpay": 224644.0,
+      "overpay_pct": 2.17,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-23T22:57:42Z|4606|Mario||10600011.00"
+    },
+    {
+      "transfer_id": "18",
+      "timestamp": "2026-12-24T01:49:06Z",
+      "date": "2026-12-24",
+      "player_id": "2006",
+      "player_name": "Posch",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 13222222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T01:49:06Z|2006|Flo24||13222222.00"
+    },
+    {
+      "transfer_id": "15",
+      "timestamp": "2026-12-24T02:50:31Z",
+      "date": "2026-12-24",
+      "player_id": "6319",
+      "player_name": "Honorat",
+      "buyer": null,
+      "seller": "Flo24",
+      "price": 8677337.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-24T02:50:31Z|6319||Flo24|8677337.00"
     }
   ]
 }
