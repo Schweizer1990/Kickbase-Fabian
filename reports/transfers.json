@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T21:44:48.305693",
+  "updated_at": "2026-12-25T09:40:31.754663",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23080,9 +23080,9 @@
       "buyer": null,
       "seller": "Mario",
       "price": 500000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-24T17:55:27Z|14899||Mario|500000.00"
     },
@@ -23115,6 +23115,96 @@
       "overpay_pct": 1.06,
       "type": "kickbase_purchase",
       "event_key": "2026-12-24T20:59:59Z|12367|Fabian||681215.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-24T22:45:40Z",
+      "date": "2026-12-24",
+      "player_id": "11875",
+      "player_name": "van den Berg",
+      "buyer": null,
+      "seller": "AndiiRutz_1",
+      "price": 500000.0,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-24T22:45:40Z|11875||AndiiRutz_1|500000.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-24T23:01:47Z",
+      "date": "2026-12-24",
+      "player_id": "12158",
+      "player_name": "Vozar",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 888888.0,
+      "market_value_at_transfer": 622964.0,
+      "overpay": 265924.0,
+      "overpay_pct": 42.69,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T23:01:47Z|12158|AndiiRutz_1||888888.00"
+    },
+    {
+      "transfer_id": "40",
+      "timestamp": "2026-12-24T23:56:53Z",
+      "date": "2026-12-24",
+      "player_id": "4446",
+      "player_name": "Kemlein",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 1345685.0,
+      "market_value_at_transfer": 926879.0,
+      "overpay": 418806.0,
+      "overpay_pct": 45.18,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-24T23:56:53Z|4446|Joel||1345685.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-25T00:51:29Z",
+      "date": "2026-12-25",
+      "player_id": "2746",
+      "player_name": "Schick",
+      "buyer": "KönigMario",
+      "seller": null,
+      "price": 42464475.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-25T00:51:29Z|2746|KönigMario||42464475.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-25T06:57:48Z",
+      "date": "2026-12-25",
+      "player_id": "11570",
+      "player_name": "Sebulonsen",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 8652525.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-25T06:57:48Z|11570|AndiiRutz_1||8652525.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-25T08:01:57Z",
+      "date": "2026-12-25",
+      "player_id": "3307",
+      "player_name": "Bachmann",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 650000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-25T08:01:57Z|3307|Joel||650000.00"
     }
   ]
 }
