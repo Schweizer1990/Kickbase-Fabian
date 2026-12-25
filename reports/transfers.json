@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:45:25.601098",
+  "updated_at": "2026-12-25T22:10:29.680099",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23280,6 +23280,21 @@
       "overpay_pct": 39.3,
       "type": "kickbase_purchase",
       "event_key": "2026-12-25T21:06:57Z|60|AndiiRutz_1||2101005.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-25T22:06:36Z",
+      "date": "2026-12-25",
+      "player_id": "3124",
+      "player_name": "Wimmer",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 4999998.0,
+      "market_value_at_transfer": 4482501.0,
+      "overpay": 517497.0,
+      "overpay_pct": 11.54,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-25T22:06:36Z|3124|Bommer||4999998.00"
     }
   ]
 }
