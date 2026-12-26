@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T16:08:03.546734",
+  "updated_at": "2026-12-26T20:34:22.001387",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23520,6 +23520,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-26T15:38:36Z|7282|Joel||7345164.00"
+    },
+    {
+      "transfer_id": "43",
+      "timestamp": "2026-12-26T18:12:44Z",
+      "date": "2026-12-26",
+      "player_id": "15376",
+      "player_name": "Estève",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 4444444.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-26T18:12:44Z|15376|Fabian||4444444.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-26T18:37:00Z",
+      "date": "2026-12-26",
+      "player_id": "2201",
+      "player_name": "Maina",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 9111111.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-26T18:37:00Z|2201|Fabian||9111111.00"
     }
   ]
 }
