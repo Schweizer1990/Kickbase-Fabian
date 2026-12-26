@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:11:15.601481",
+  "updated_at": "2026-12-26T13:21:42.902781",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23490,6 +23490,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-26T11:08:43Z|11958|Mario||1211111.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-26T13:16:04Z",
+      "date": "2026-12-26",
+      "player_id": "6745",
+      "player_name": "Boniface",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 1234567.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-26T13:16:04Z|6745|Joel||1234567.00"
     }
   ]
 }
