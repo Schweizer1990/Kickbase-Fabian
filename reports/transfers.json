@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T13:21:42.902781",
+  "updated_at": "2026-12-26T16:08:03.546734",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23505,6 +23505,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-26T13:16:04Z|6745|Joel||1234567.00"
+    },
+    {
+      "transfer_id": "10",
+      "timestamp": "2026-12-26T15:38:36Z",
+      "date": "2026-12-26",
+      "player_id": "7282",
+      "player_name": "Deman",
+      "buyer": "Joel",
+      "seller": null,
+      "price": 7345164.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-26T15:38:36Z|7282|Joel||7345164.00"
     }
   ]
 }
