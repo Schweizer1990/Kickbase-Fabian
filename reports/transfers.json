@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:14:30.056442",
+  "updated_at": "2026-12-27T09:11:32.536715",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23365,9 +23365,9 @@
       "buyer": null,
       "seller": "Thomasson",
       "price": 500000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-26T06:01:39Z|12243||Thomasson|500000.00"
     },
@@ -23425,9 +23425,9 @@
       "buyer": null,
       "seller": "Mario",
       "price": 500000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-26T08:45:36Z|15301||Mario|500000.00"
     },
@@ -23550,6 +23550,51 @@
       "overpay_pct": 2.83,
       "type": "kickbase_purchase",
       "event_key": "2026-12-26T18:37:00Z|2201|Fabian||9111111.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-26T21:15:00Z",
+      "date": "2026-12-26",
+      "player_id": "9598",
+      "player_name": "Gendrey",
+      "buyer": null,
+      "seller": "Flo24",
+      "price": 500000.0,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-26T21:15:00Z|9598||Flo24|500000.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-27T01:35:30Z",
+      "date": "2026-12-27",
+      "player_id": "9224",
+      "player_name": "Zimmerschied",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 5230000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T01:35:30Z|9224|Marc Frischiniemi||5230000.00"
+    },
+    {
+      "transfer_id": "10",
+      "timestamp": "2026-12-27T05:44:14Z",
+      "date": "2026-12-27",
+      "player_id": "608",
+      "player_name": "Füllkrug",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 31999999.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T05:44:14Z|608|Fabian||31999999.00"
     }
   ]
 }
