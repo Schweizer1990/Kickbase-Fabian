@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:20:10.329963",
+  "updated_at": "2026-12-27T16:53:36.866342",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23595,6 +23595,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-27T05:44:14Z|608|Fabian||31999999.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-27T12:25:54Z",
+      "date": "2026-12-27",
+      "player_id": "11162",
+      "player_name": "Avdullahu",
+      "buyer": "Thomasson",
+      "seller": null,
+      "price": 14201831.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T12:25:54Z|11162|Thomasson||14201831.00"
+    },
+    {
+      "transfer_id": "29",
+      "timestamp": "2026-12-27T14:10:58Z",
+      "date": "2026-12-27",
+      "player_id": "7320",
+      "player_name": "Scheller",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 13555555.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T14:10:58Z|7320|Fabian||13555555.00"
     }
   ]
 }
