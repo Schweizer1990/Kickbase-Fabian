@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:13:17.757893",
+  "updated_at": "2026-12-27T22:17:17.509371",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23640,6 +23640,51 @@
       "overpay_pct": -0.57,
       "type": "kickbase_purchase",
       "event_key": "2026-12-27T17:06:19Z|2804|Bommer||10600000.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-27T21:15:58Z",
+      "date": "2026-12-27",
+      "player_id": "2846",
+      "player_name": "Tillman",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 8333333.0,
+      "market_value_at_transfer": 8095060.0,
+      "overpay": 238273.0,
+      "overpay_pct": 2.94,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T21:15:58Z|2846|Bommer||8333333.00"
+    },
+    {
+      "transfer_id": "29",
+      "timestamp": "2026-12-27T21:29:40Z",
+      "date": "2026-12-27",
+      "player_id": "3491",
+      "player_name": "Klaas",
+      "buyer": null,
+      "seller": "Joel",
+      "price": 500000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-27T21:29:40Z|3491||Joel|500000.00"
+    },
+    {
+      "transfer_id": "14",
+      "timestamp": "2026-12-27T22:14:05Z",
+      "date": "2026-12-27",
+      "player_id": "15193",
+      "player_name": "Rots",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 9000008.0,
+      "market_value_at_transfer": 8612349.0,
+      "overpay": 387659.0,
+      "overpay_pct": 4.5,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T22:14:05Z|15193|Marc Frischiniemi||9000008.00"
     }
   ]
 }
