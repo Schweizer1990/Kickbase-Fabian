@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:53:36.866342",
+  "updated_at": "2026-12-27T21:07:40.466769",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23575,9 +23575,9 @@
       "buyer": "Marc Frischiniemi",
       "seller": null,
       "price": 5230000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 5140258.0,
+      "overpay": 89742.0,
+      "overpay_pct": 1.75,
       "type": "kickbase_purchase",
       "event_key": "2026-12-27T01:35:30Z|9224|Marc Frischiniemi||5230000.00"
     },
@@ -23590,9 +23590,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 31999999.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 28972997.0,
+      "overpay": 3027002.0,
+      "overpay_pct": 10.45,
       "type": "kickbase_purchase",
       "event_key": "2026-12-27T05:44:14Z|608|Fabian||31999999.00"
     },
@@ -23605,9 +23605,9 @@
       "buyer": "Thomasson",
       "seller": null,
       "price": 14201831.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 13832755.0,
+      "overpay": 369076.0,
+      "overpay_pct": 2.67,
       "type": "kickbase_purchase",
       "event_key": "2026-12-27T12:25:54Z|11162|Thomasson||14201831.00"
     },
@@ -23620,11 +23620,26 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 13555555.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 12695699.0,
+      "overpay": 859856.0,
+      "overpay_pct": 6.77,
       "type": "kickbase_purchase",
       "event_key": "2026-12-27T14:10:58Z|7320|Fabian||13555555.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-27T17:06:19Z",
+      "date": "2026-12-27",
+      "player_id": "2804",
+      "player_name": "Musiala",
+      "buyer": "Bommer",
+      "seller": null,
+      "price": 10600000.0,
+      "market_value_at_transfer": 10660802.0,
+      "overpay": -60802.0,
+      "overpay_pct": -0.57,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-27T17:06:19Z|2804|Bommer||10600000.00"
     }
   ]
 }
