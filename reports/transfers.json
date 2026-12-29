@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:51:44.575565",
+  "updated_at": "2026-12-29T09:00:28.251217",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23895,6 +23895,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-29T07:22:45Z|1685|Marc Frischiniemi||61450000.00"
+    },
+    {
+      "transfer_id": "8",
+      "timestamp": "2026-12-29T08:57:40Z",
+      "date": "2026-12-29",
+      "player_id": "10916",
+      "player_name": "Ayhan",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 7222222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-29T08:57:40Z|10916|Marc Frischiniemi||7222222.00"
     }
   ]
 }
