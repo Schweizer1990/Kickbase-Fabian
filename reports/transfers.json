@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T00:51:55.893615",
+  "updated_at": "2026-12-29T08:51:44.575565",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23835,6 +23835,66 @@
       "overpay_pct": -0.06,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T20:55:49Z|7219|Simon Koller||5111118.00"
+    },
+    {
+      "transfer_id": "77",
+      "timestamp": "2026-12-29T01:24:28Z",
+      "date": "2026-12-29",
+      "player_id": "6148",
+      "player_name": "Pinckert",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 12508173.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-29T01:24:28Z|6148||Mario|12508173.00"
+    },
+    {
+      "transfer_id": "7",
+      "timestamp": "2026-12-29T04:08:15Z",
+      "date": "2026-12-29",
+      "player_id": "13888",
+      "player_name": "Doué",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 4825252.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-29T04:08:15Z|13888|AndiiRutz_1||4825252.00"
+    },
+    {
+      "transfer_id": "3",
+      "timestamp": "2026-12-29T05:10:56Z",
+      "date": "2026-12-29",
+      "player_id": "11101",
+      "player_name": "Albert",
+      "buyer": "AndiiRutz_1",
+      "seller": null,
+      "price": 2424222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-29T05:10:56Z|11101|AndiiRutz_1||2424222.00"
+    },
+    {
+      "transfer_id": "2",
+      "timestamp": "2026-12-29T07:22:45Z",
+      "date": "2026-12-29",
+      "player_id": "1685",
+      "player_name": "Kimmich",
+      "buyer": "Marc Frischiniemi",
+      "seller": null,
+      "price": 61450000.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-29T07:22:45Z|1685|Marc Frischiniemi||61450000.00"
     }
   ]
 }
