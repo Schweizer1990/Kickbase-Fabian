@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:42:14.786979",
+  "updated_at": "2026-12-29T00:51:55.893615",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23710,9 +23710,9 @@
       "buyer": "Simon Koller",
       "seller": null,
       "price": 24111113.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 24050278.0,
+      "overpay": 60835.0,
+      "overpay_pct": 0.25,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T01:11:16Z|11006|Simon Koller||24111113.00"
     },
@@ -23725,9 +23725,9 @@
       "buyer": "KönigMario",
       "seller": null,
       "price": 1454321.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 1371508.0,
+      "overpay": 82813.0,
+      "overpay_pct": 6.04,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T02:40:29Z|15313|KönigMario||1454321.00"
     },
@@ -23740,9 +23740,9 @@
       "buyer": "KönigMario",
       "seller": null,
       "price": 1663312.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 1613994.0,
+      "overpay": 49318.0,
+      "overpay_pct": 3.06,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T02:40:59Z|7543|KönigMario||1663312.00"
     },
@@ -23755,9 +23755,9 @@
       "buyer": null,
       "seller": "KönigMario",
       "price": 500000.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 500000.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
       "type": "kickbase_sale",
       "event_key": "2026-12-28T03:02:37Z|3139||KönigMario|500000.00"
     },
@@ -23770,9 +23770,9 @@
       "buyer": null,
       "seller": "KönigMario",
       "price": 1103169.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 1404439.0,
+      "overpay": -301270.0,
+      "overpay_pct": -21.45,
       "type": "kickbase_sale",
       "event_key": "2026-12-28T05:23:44Z|14908||KönigMario|1103169.00"
     },
@@ -23785,9 +23785,9 @@
       "buyer": "Fabian",
       "seller": null,
       "price": 11111111.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 10255307.0,
+      "overpay": 855804.0,
+      "overpay_pct": 8.34,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T05:27:14Z|2015|Fabian||11111111.00"
     },
@@ -23800,9 +23800,9 @@
       "buyer": "Flo24",
       "seller": null,
       "price": 14666666.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 13094470.0,
+      "overpay": 1572196.0,
+      "overpay_pct": 12.01,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T05:57:02Z|2373|Flo24||14666666.00"
     },
@@ -23815,11 +23815,26 @@
       "buyer": "Simon Koller",
       "seller": null,
       "price": 8661539.0,
-      "market_value_at_transfer": null,
-      "overpay": null,
-      "overpay_pct": null,
+      "market_value_at_transfer": 8797987.0,
+      "overpay": -136448.0,
+      "overpay_pct": -1.55,
       "type": "kickbase_purchase",
       "event_key": "2026-12-28T18:28:14Z|6292|Simon Koller||8661539.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-28T20:55:49Z",
+      "date": "2026-12-28",
+      "player_id": "7219",
+      "player_name": "Jóhannesson",
+      "buyer": "Simon Koller",
+      "seller": null,
+      "price": 5111118.0,
+      "market_value_at_transfer": 5114195.0,
+      "overpay": -3077.0,
+      "overpay_pct": -0.06,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-28T20:55:49Z|7219|Simon Koller||5111118.00"
     }
   ]
 }
