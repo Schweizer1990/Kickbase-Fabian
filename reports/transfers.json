@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:00:28.251217",
+  "updated_at": "2026-12-29T12:55:03.887168",
   "transfers": [
     {
       "transfer_id": "13",
@@ -23910,6 +23910,51 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-29T08:57:40Z|10916|Marc Frischiniemi||7222222.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-29T10:17:58Z",
+      "date": "2026-12-29",
+      "player_id": "2694",
+      "player_name": "Stiller",
+      "buyer": "Mario",
+      "seller": null,
+      "price": 23912199.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-29T10:17:58Z|2694|Mario||23912199.00"
+    },
+    {
+      "transfer_id": "9",
+      "timestamp": "2026-12-29T12:02:50Z",
+      "date": "2026-12-29",
+      "player_id": "2694",
+      "player_name": "Stiller",
+      "buyer": null,
+      "seller": "Mario",
+      "price": 23912199.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-29T12:02:50Z|2694||Mario|23912199.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-29T12:33:22Z",
+      "date": "2026-12-29",
+      "player_id": "2725",
+      "player_name": "Bornauw",
+      "buyer": "Simon Koller",
+      "seller": null,
+      "price": 13111168.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-29T12:33:22Z|2725|Simon Koller||13111168.00"
     }
   ]
 }
