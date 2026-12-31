@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T12:34:54.105447",
+  "updated_at": "2026-12-31T17:48:06.749737",
   "transfers": [
     {
       "transfer_id": "13",
@@ -24360,6 +24360,21 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-31T11:15:28Z|2383|Flo24||35555555.00"
+    },
+    {
+      "transfer_id": "6",
+      "timestamp": "2026-12-31T13:22:12Z",
+      "date": "2026-12-31",
+      "player_id": "1865",
+      "player_name": "Poulsen",
+      "buyer": "Fabian",
+      "seller": null,
+      "price": 3222222.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-31T13:22:12Z|1865|Fabian||3222222.00"
     }
   ]
 }
