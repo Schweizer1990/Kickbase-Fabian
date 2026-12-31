@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:28:25.511207",
+  "updated_at": "2026-12-31T12:34:54.105447",
   "transfers": [
     {
       "transfer_id": "13",
@@ -24330,6 +24330,36 @@
       "overpay_pct": null,
       "type": "kickbase_purchase",
       "event_key": "2026-12-31T04:54:22Z|7781|AndiiRutz_1||1612225.00"
+    },
+    {
+      "transfer_id": "28",
+      "timestamp": "2026-12-31T08:46:10Z",
+      "date": "2026-12-31",
+      "player_id": "2201",
+      "player_name": "Maina",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 9495811.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2026-12-31T08:46:10Z|2201||Fabian|9495811.00"
+    },
+    {
+      "transfer_id": "3",
+      "timestamp": "2026-12-31T11:15:28Z",
+      "date": "2026-12-31",
+      "player_id": "2383",
+      "player_name": "Schlotterbeck",
+      "buyer": "Flo24",
+      "seller": null,
+      "price": 35555555.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_purchase",
+      "event_key": "2026-12-31T11:15:28Z|2383|Flo24||35555555.00"
     }
   ]
 }
