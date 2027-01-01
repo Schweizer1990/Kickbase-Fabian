@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T21:39:03.391862",
+  "updated_at": "2027-01-01T22:32:03.170107",
   "transfers": [
     {
       "transfer_id": "13",
@@ -24630,6 +24630,36 @@
       "overpay_pct": 5.29,
       "type": "kickbase_purchase",
       "event_key": "2027-01-01T20:04:57Z|4654|Thomasson||1547283.00"
+    },
+    {
+      "transfer_id": "43",
+      "timestamp": "2027-01-01T21:47:35Z",
+      "date": "2027-01-01",
+      "player_id": "15376",
+      "player_name": "Estève",
+      "buyer": null,
+      "seller": "Fabian",
+      "price": 5108878.0,
+      "market_value_at_transfer": 5108878.0,
+      "overpay": 0.0,
+      "overpay_pct": 0.0,
+      "type": "kickbase_sale",
+      "event_key": "2027-01-01T21:47:35Z|15376||Fabian|5108878.00"
+    },
+    {
+      "transfer_id": "29",
+      "timestamp": "2027-01-01T22:18:45Z",
+      "date": "2027-01-01",
+      "player_id": "2498",
+      "player_name": "Baack",
+      "buyer": "Simon Koller",
+      "seller": null,
+      "price": 5344444.0,
+      "market_value_at_transfer": 5213951.0,
+      "overpay": 130493.0,
+      "overpay_pct": 2.5,
+      "type": "kickbase_purchase",
+      "event_key": "2027-01-01T22:18:45Z|2498|Simon Koller||5344444.00"
     }
   ]
 }
