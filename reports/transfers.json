@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:02:06.502893",
+  "updated_at": "2027-01-01T18:01:02.568349",
   "transfers": [
     {
       "transfer_id": "13",
@@ -24600,6 +24600,21 @@
       "overpay_pct": null,
       "type": "kickbase_sale",
       "event_key": "2027-01-01T12:20:17Z|15211||Flo24|26971736.00"
+    },
+    {
+      "transfer_id": "5",
+      "timestamp": "2027-01-01T13:22:45Z",
+      "date": "2027-01-01",
+      "player_id": "3209",
+      "player_name": "Engelhardt",
+      "buyer": null,
+      "seller": "Marc Frischiniemi",
+      "price": 20451529.0,
+      "market_value_at_transfer": null,
+      "overpay": null,
+      "overpay_pct": null,
+      "type": "kickbase_sale",
+      "event_key": "2027-01-01T13:22:45Z|3209||Marc Frischiniemi|20451529.00"
     }
   ]
 }
